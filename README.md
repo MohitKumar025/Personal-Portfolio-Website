@@ -1,12 +1,94 @@
-# React + Vite
+🌟 Personal Portfolio — Frontend Engineer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Hi, I’m Mohit Kumar, a frontend engineer who loves turning ideas into clean, performant, and visually striking web applications.
+This repo contains the source code for my personal portfolio website — designed to showcase my craft and help me connect with hiring managers, recruiters, and collaborators.
 
-Currently, two official plugins are available:
+<!-- Add a screenshot -->
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🎯 Why This Portfolio?
 
-## Expanding the ESLint configuration
+Recruiters are busy.
+That’s why I designed this portfolio to deliver impact at a glance:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚡ Fast & Lightweight → Built with Vite for instant loading
+
+🎨 Modern UI/UX → Minimal, elegant, and recruiter-friendly
+
+📱 Responsive → Smooth across mobile, tablet, and desktop
+
+♿ Accessible → Semantic HTML, focus states, high contrast
+
+✨ Interactive → Subtle animations & hover effects
+
+This isn’t just a portfolio — it’s a demonstration of my frontend skills in action.
+
+🛠 Tech Stack
+
+React.js (JavaScript) → Component-driven architecture
+
+Tailwind CSS → Modern utility-first styling
+
+Vite → Lightning-fast dev & optimized builds
+
+Framer Motion → Smooth animations & micro-interactions
+
+Formspree → Contact form handling
+
+📂 Website Structure
+
+Hero → Engaging headline & intro
+
+About Me → My focus and frontend expertise
+
+Projects → Selected case studies with visuals & links
+
+Skills → My strongest tools, frameworks, and methods
+
+Blog (Optional) → My thoughts on frontend engineering
+
+Contact → Direct call-to-action form
+
+Footer → Links & credits
+
+🚀 Getting Started
+
+Clone & run this project locally:
+
+# 1. Clone repo
+git clone https://github.com/mohitkumar025/Personal-Portfolio-Website.git
+cd portfolio
+
+# 2. Install dependencies
+npm install
+
+# 3. Start dev server
+npm run dev
+
+
+Build for production:
+
+npm run build
+
+📸 Screenshots
+Desktop	Mobile
+
+	
+💡 My Value as a Frontend Engineer
+
+I write maintainable, scalable code using best practices
+
+I craft beautiful, accessible UIs that people actually enjoy using
+
+I stay current with modern frontend tools (React, Tailwind, Vite, Framer Motion)
+
+I bring a blend of engineering + design thinking
+
+If you’re looking for someone who can ship polished user interfaces quickly and effectively — I’d love to talk.
+
+⭐ Support
+
+If this project resonates with you, please star this repo.
+It helps me get noticed by hiring managers — and keeps me building great things.
+
+🔥 This portfolio is more than code — it’s my personal brand.
+I’m excited to bring the same level of care, creativity, and performance to your team.
